@@ -6,11 +6,11 @@ const strikes = [
     },
     {
         id: 1,
-        text: ["your gold","how does to work?\nare you paying someone?"]
+        text: ["your gold", "how does to work?\nare you paying someone?"]
     },
     {
         id: 2,
-        text: ["infinity","something that seams big but is still a lot smaller than you think"]
+        text: ["infinity", "something that seems big but is still a lot smaller than you think"]
     },
     {
         id: 3,
@@ -38,7 +38,7 @@ const strikes = [
     },
     {
         id: 9,
-        text: ["your back?","what are you doing?", "and you've gotten even stronger...", "i need to warn the others"]
+        text: ["you're back?","what are you doing?", "and you've gotten even stronger...", "i need to warn the others"]
     },
     {
         id: 10,
@@ -118,7 +118,7 @@ const strikes = [
     {
         id: 25,
         name: "Alpha",
-        text: ["oh your finished my reality", "i have given you a choice player", "destroy what you have worked on or help us destroy the multiverse"]
+        text: ["oh you have finished my reality", "i have given you a choice player", "destroy what you have worked on or help us destroy the multiverse"]
     },
     {
         id: 26,
@@ -128,7 +128,7 @@ const strikes = [
     {
         id: 27,
         name: "Alpha",
-        text: ["end this suffering", "not all of us cnd be killed", "thank you for your help"]
+        text: ["end this suffering", "not all of us can be killed", "thank you for your help"]
     },
     {
         id: 28,
